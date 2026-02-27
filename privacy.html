@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Eag War Helper</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        .last-updated {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #1a1a1a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 24px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #444;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #444;
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .contact {
+            background: #e7f3ff;
+            padding: 15px;
+            border-left: 4px solid #2196F3;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        a {
+            color: #2196F3;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for Eag War Helper</h1>
+        <p class="last-updated">Last updated: <span id="currentDate"></span></p>
+
+        <div class="highlight">
+            <strong>Summary:</strong> Eag War Helper does not collect, transmit, or share any user data. All extension functionality operates entirely within your browser.
+        </div>
+
+        <h2>Data Collection</h2>
+        <p>Eag War Helper does not collect, transmit, or share any user data. We do not track your browsing activity, personal information, or any other data.</p>
+
+        <h2>Local Storage</h2>
+        <p>The extension uses Chrome's local storage API to save your preferences on your device. This includes:</p>
+        <ul>
+            <li>Highlight settings (which statuses to highlight)</li>
+            <li>Timer positions and display preferences</li>
+            <li>Opacity and font size settings</li>
+            <li>Your Torn API key (if you choose to provide it)</li>
+        </ul>
+        <p><strong>Important:</strong> This data:</p>
+        <ul>
+            <li>Is stored only on your local device</li>
+            <li>Is never transmitted to external servers</li>
+            <li>Is never shared with third parties</li>
+            <li>Can be deleted at any time by uninstalling the extension or clearing browser data</li>
+        </ul>
+
+        <h2>API Key Usage</h2>
+        <p>If you choose to provide your Torn API key to enable hospital timer features:</p>
+        <ul>
+            <li>Your API key is stored locally in your browser using Chrome's secure storage</li>
+            <li>It is only used to fetch data from the official Torn API (api.torn.com) for displaying hospital timers</li>
+            <li>Your API key is never shared, transmitted, or stored on any external servers</li>
+            <li>All API communication is direct between your browser and the official Torn API service</li>
+        </ul>
+
+        <h2>Third-Party Services</h2>
+        <p>This extension loads Font Awesome icon library from cdnjs.cloudflare.com for displaying UI icons. This is a well-known, trusted CDN service. No user data is transmitted to this service, and the icons are purely for visual presentation purposes.</p>
+
+        <h2>Permissions</h2>
+        <p>This extension requests the following permissions:</p>
+        <ul>
+            <li><strong>Storage:</strong> To save your preferences locally in your browser</li>
+            <li><strong>Host Permission (api.torn.com):</strong> To fetch hospital timer data from the Torn API when you provide your API key</li>
+        </ul>
+        <p>These permissions are used solely for the extension's functionality and are not used to collect or transmit any user data.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated "Last updated" date. We encourage you to review this policy periodically.</p>
+
+        <div class="contact">
+            <h2>Contact</h2>
+            <p>If you have any questions about this privacy policy or the extension, please contact:</p>
+            <p><strong>Eagger [3264609]</strong><br>
+            <a href="https://www.torn.com/profiles.php?XID=3264609" target="_blank">Torn Profile</a></p>
+        </div>
+
+        <div class="footer">
+            <p>Eag War Helper - Chrome Extension Privacy Policy</p>
+        </div>
+    </div>
+
+    <script>
+        // Set current date
+        document.getElementById('currentDate').textContent = new Date().toLocaleDateString('en-US', { 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+    </script>
+</body>
+</html>
